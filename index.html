@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jab We Fought</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap');
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh; 
+      min-width: 100vw;       /* ✅ was vh, fixed to vw */
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0 0%, #e0c3fc 50%, #a8edea 100%);
+      background-attachment: fixed;
+      background-size: cover;
+      animation: bgShift 15s ease infinite;
+    }
+
+    @keyframes bgShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .signboard {
+      margin-top: 40px;
+      width: 75%;
+      max-width: 600px;
+      transform-origin: top left;
+      animation: plunge 1.5s cubic-bezier(0.25, 1, 0.5, 1) forwards,
+                 shrinkUp 1s ease-in-out forwards 2s,
+                 swing 5s ease-in-out infinite 3s;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(255, 182, 193, 0.5);
+      position: relative;
+    }
+
+    .signboard::after {
+      content: "";
+      position: absolute;
+      top: -20px;
+      left: -20px;
+      right: -20px;
+      bottom: -20px;
+      border-radius: 30px;
+      background: radial-gradient(circle, rgba(255,182,193,0.35), transparent 70%);
+      z-index: -1;
+      filter: blur(20px);
+    }
+
+    @keyframes plunge {
+      0%   { transform: translateY(-100vh) rotate(0deg) scale(1); opacity: 0; }
+      60%  { transform: translateY(30px) rotate(6deg) scale(1); opacity: 1; }
+      80%  { transform: translateY(-15px) rotate(6deg) scale(1); }
+      100% { transform: translateY(0) rotate(6deg) scale(1); }
+    }
+
+    @keyframes shrinkUp {
+      0%   { transform: translate(0, 0) rotate(6deg) scale(1); }
+      100% { transform: translate(20%, -40px) rotate(6deg) scale(0.85); }
+    }
+
+    @keyframes swing {
+      0%   { transform: translate(20%, -40px) rotate(5deg) scale(0.85); }
+      25%  { transform: translate(20%, -40px) rotate(10deg) scale(0.85); }
+      50%  { transform: translate(20%, -40px) rotate(3deg) scale(0.85); }
+      75%  { transform: translate(20%, -40px) rotate(8deg) scale(0.85); }
+      100% { transform: translate(20%, -40px) rotate(5deg) scale(0.85); }
+    }
+
+    .options {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      opacity: 0;
+      animation: fadeIn 2s ease-in forwards;
+      animation-delay: 5s;
+      max-width: 1000px;
+      position: relative;
+    }
+
+    .option {
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      width: 260px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .option:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 8px 25px rgba(255, 182, 193, 0.4);
+    }
+
+    .gif-container {
+      border-radius: 15px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      max-height: 160px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .gif-container iframe,
+    .gif-container img,
+    .gif-container div {
+      max-width: 100%;
+      max-height: 160px;
+    }
+
+    .option button {
+      margin-top: 8px;
+      padding: 12px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      background: linear-gradient(135deg, #ff9a9e, #fecfef);
+      color: #fff;
+      width: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .option button:hover {
+      transform: scale(1.07);
+      box-shadow: 0 4px 15px rgba(255, 182, 193, 0.5);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <img src="ChatGPT Image Aug 29, 2025, 05_50_54 PM.png" class="signboard" alt="Jab We Fought Sign">
+
+  <div class="options">
+    <div class="option">
+      <div class="gif-container">
+        <div class="tenor-gif-embed" data-postid="23870500" data-share-method="host" data-aspect-ratio="1" data-width="100%"></div>
+      </div>
+      <button><a href="happy.html" class="cute-btn">🌸 Jao Maaf Kiya 💖</a></button>
+    </div>
+
+    <div class="option naughty">
+      <div class="gif-container">
+        <div class="tenor-gif-embed" data-postid="8379098673146362807" data-share-method="host" data-aspect-ratio="1" data-width="100%"></div>
+      </div>
+      <button>😤 Nahi karungi, Tum gadhe ho 🐴</button>
+    </div>
+  </div>
+
+  <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+  <script>
+    const naughtyCard = document.querySelector(".option.naughty");
+    const naughtyBtn = naughtyCard.querySelector("button");
+    const original = { x: 0, y: 0 };
+    let resetTimeout;
+
+    naughtyBtn.addEventListener("mouseenter", () => {
+      clearTimeout(resetTimeout);
+
+      // random offset but not too crazy
+      const offsetX = (Math.random() * 120) - 60;  
+      const offsetY = (Math.random() * 80) - 40;   
+
+      naughtyCard.style.transform = `translate(${offsetX}px, ${offsetY}px)`;
+
+      resetTimeout = setTimeout(() => {
+        naughtyCard.style.transform = `translate(${original.x}px, ${original.y}px)`;
+      }, 2500);
+    });
+  </script>
+</body>
+</html>

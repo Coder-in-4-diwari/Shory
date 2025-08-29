@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Page 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      overflow: hidden;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    .gif-container {
+      position: relative;
+      text-align: center;
+      z-index: 2;
+    }
+
+    /* Floating Happy Text */
+    .floating-text {
+      position: absolute;
+      font-size: 3.5rem;   /* 🔥 Bigger text */
+      font-weight: bold;
+      color: #ff4081;
+      text-shadow: 0 0 10px rgba(255, 64, 129, 0.6); /* cute glow */
+      animation: floatText 5s infinite ease-in-out;
+    }
+
+    @keyframes floatText {
+      0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+      50%  { transform: translateY(-120px) rotate(10deg); opacity: 0.8; }
+      100% { transform: translateY(0) rotate(-10deg); opacity: 1; }
+    }
+
+    /* Floating decorative hearts/stars */
+    .particle {
+      position: absolute;
+      font-size: 2rem; /* slightly bigger too */
+      opacity: 0.8;
+      animation: floatParticles 6s linear infinite;
+    }
+
+    @keyframes floatParticles {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 1; }
+      100% { transform: translateY(-20vh) scale(1.2); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="gif-container">
+    <div class="tenor-gif-embed" data-postid="23625303" data-share-method="host" data-aspect-ratio="1" data-width="350px">
+      <a href="https://tenor.com/view/cat-jump-happy-jumping-for-joy-jumping-gif-23625303">Cat Jump Sticker</a> from 
+      <a href="https://tenor.com/search/cat-stickers">Cat Stickers</a>
+    </div>
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+    <div class="floating-text" style="top:-80px; left:-100px;">Happy 🎉</div>
+    <div class="floating-text" style="top:-50px; right:-120px; animation-delay:1s;">Happy 💖</div>
+    <div class="floating-text" style="top:300px; left:50px; animation-delay:2s;">Happy 😍</div>
+  </div>
+
+  <!-- Decorative floating particles -->
+  <div class="particle" style="left:10%; animation-delay:0s;">💖</div>
+  <div class="particle" style="left:30%; animation-delay:1s;">✨</div>
+  <div class="particle" style="left:50%; animation-delay:2s;">🌸</div>
+  <div class="particle" style="left:70%; animation-delay:3s;">💫</div>
+  <div class="particle" style="left:90%; animation-delay:4s;">💕</div>
+</body>
+</html>
